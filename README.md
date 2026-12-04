@@ -1,8 +1,8 @@
-# Calculadora-Multiversal-Python-Semanapy
+# Calculadora-PRO-1.0-Python-Semanapy
 
-## 🌌 Calculadora Multiversal — Python
+## 🌌 Calculadora PRO 1.0 — Python
 
-A **Calculadora Multiversal** é um projeto desenvolvido em Python como parte do desafio **Semanapy**, que tem como objetivo praticar programação diariamente, desenvolver o raciocínio lógico e aprimorar habilidades na construção de soluções utilizando a linguagem Python.
+A **Calculadora PRO 1.0** é um projeto desenvolvido em Python como parte do desafio **Semanapy**, que tem como objetivo praticar programação diariamente, desenvolver o raciocínio lógico e aprimorar habilidades na construção de soluções utilizando a linguagem Python.
 
 A aplicação funciona por meio de um menu interativo, oferecendo diferentes ferramentas matemáticas, desde operações básicas até cálculos de álgebra, geometria, estatística e probabilidade.
 
@@ -169,7 +169,7 @@ cd NOME_DO_REPOSITORIO
 **Passo 3 — Execute o arquivo:**
 
 ```bash
-python calculadora_multiversal.py
+python calculadora_pro.py
 ```
 
 Após executar, o menu principal será apresentado no terminal.
@@ -180,7 +180,7 @@ Ao iniciar o programa, o usuário encontrará o seguinte menu:
 
 ```text
 ==========================================
-     CALCULADORA MULTIVERSAL PYTHON
+     CALCULADORA PRO 1.0 PYTHON
 ==========================================
 1. Operações Básicas
 2. Operações Intermediárias e Frações
@@ -204,7 +204,7 @@ Mais do que construir uma calculadora, a proposta foi transformar conhecimentos 
 
 Este projeto faz parte do **Semanapy**, um desafio de programação que consiste em desenvolver e publicar um projeto por dia durante a semana, utilizando Python como ferramenta de aprendizado e evolução técnica.
 
-**Projeto 03 — Calculadora Multiversal**
+**Projeto 03 — Calculadora PRO 1.0**
 
 ---
 
