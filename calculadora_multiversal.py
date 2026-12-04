@@ -254,7 +254,7 @@ def menu_estatistica():
 def iniciar_calculadora():
     while True:
         print("\n" + "=" * 42)
-        print("     CALCULADORA MULTIVERSAL PYTHON")
+        print("     CALCULADORA PRO 1.0 PYTHON")
         print("=" * 42)
         print("1. Operações Básicas")
         print("2. Operações Intermediárias e Frações")
@@ -277,7 +277,7 @@ def iniciar_calculadora():
         elif escolha == "5":
             menu_estatistica()
         elif escolha == "0":
-            print("Encerrando a Calculadora Multiversal. Até mais!")
+            print("Encerrando a Calculadora PRO 1.0. Até mais!")
             break
         else:
             print("Opção inválida! Tente novamente.")
